@@ -9,3 +9,91 @@ body {
   position: relative;
 }
 
+/* === Menú centrado === */
+.header__menu {
+  margin: 0 auto;
+}
+
+.header__menu .nav-link {
+  color: white !important;
+  font-weight: 500;
+  margin: 0 15px;
+  transition: color 0.3s;
+}
+
+.header__menu .nav-link:hover,
+.header__menu .nav-link.active {
+  color: #ff7f00 !important;
+}
+
+/* === Iconos derecha === */
+.header__icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header__icons .icon-link {
+  color: white;
+  font-size: 1.25rem;
+  transition: color 0.3s;
+}
+
+.header__icons .icon-link:hover {
+  color: #ff7f00;
+}
+
+.header__logo {
+  font-weight: 700;
+  color: #ff7f00 !important;
+  font-size: 1.5rem;
+}
+
+.header__menu .nav-link {
+  color: white !important;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.header__menu .nav-link:hover {
+  color: #ff7f00 !important;
+}
+
+/* === Hero Section === */
+.hero {
+  height: 100vh;
+  background: white(0, 0, 0, 0.45);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero__subtitle {
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: #ff7f00;
+  font-weight: 600;
+}
+
+.hero__title {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.hero__buttons .btn {
+  border-radius: 30px;
+  font-weight: 600;
+  padding: 10px 25px;
+}
+
+.hero__buttons .btn-warning {
+  background-color: #ff7f00;
+  border-color: #ff7f00;
+}
+
+.hero__buttons .btn-outline-light:hover {
+  background-color: #ff7f00;
+  border-color: #ff7f00;
+}
+
+
