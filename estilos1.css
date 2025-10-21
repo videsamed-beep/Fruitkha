@@ -1,0 +1,11 @@
+/* === Configuración general === */
+body {
+  margin: 0;
+}
+
+.header {
+  background: url(fondoimg.jpg) no-repeat center center/cover;
+  height: 100vh;
+  position: relative;
+}
+
